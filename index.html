@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Enterprise Consulting & Digital Solutions - Transforming businesses through innovative technology and strategic insights.">
+    <meta name="keywords" content="enterprise consulting, digital transformation, MATLAB, engineering solutions, premium services">
+    <meta name="author" content="Arince">
+    <meta name="theme-color" content="#0a0a0a">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Arince | Enterprise Consulting & Digital Solutions">
+    <meta property="og:description" content="Transforming businesses through innovative technology and strategic insights.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/og-image.jpg">
+
+    <title>Arince | Enterprise Consulting & Digital Solutions</title>
+
+    <!-- Preload critical assets -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">A</div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">Arince</span>
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#work" class="nav-link">Work</a></li>
+                <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary nav-cta">Get Started</a>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <span class="toggle-bar"></span>
+                    <span class="toggle-bar"></span>
+                    <span class="toggle-bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg">
+                <div class="hero-grid"></div>
+                <div class="hero-gradient"></div>
+                <div class="hero-particles" id="hero-particles"></div>
+            </div>
+
+            <div class="hero-content container">
+                <div class="hero-badge animate-on-scroll">
+                    <span class="badge-dot"></span>
+                    <span class="badge-text">Available for Enterprise Projects</span>
+                </div>
+
+                <h1 class="hero-title animate-on-scroll">
+                    <span class="title-line">Transforming</span>
+                    <span class="title-line title-accent">Vision</span>
+                    <span class="title-line">Into Reality</span>
+                </h1>
+
+                <p class="hero-description animate-on-scroll">
+                    Enterprise-grade consulting and digital solutions that drive
+                    measurable results. Specializing in MATLAB, engineering systems,
+                    and strategic technology implementation.
+                </p>
+
+                <div class="hero-cta animate-on-scroll">
+                    <a href="#work" class="btn btn-primary btn-large">
+                        <span>View Portfolio</span>
+                        <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-outline btn-large">
+                        <span>Schedule Consultation</span>
+                    </a>
+                </div>
+
+                <div class="hero-stats animate-on-scroll">
+                    <div class="stat-item">
+                        <span class="stat-value" data-count="150">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">Projects Delivered</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-value" data-count="50">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">Enterprise Clients</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-value" data-count="12">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-3d-element">
+                <div class="cube">
+                    <div class="cube-face cube-front"></div>
+                    <div class="cube-face cube-back"></div>
+                    <div class="cube-face cube-right"></div>
+                    <div class="cube-face cube-left"></div>
+                    <div class="cube-face cube-top"></div>
+                    <div class="cube-face cube-bottom"></div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <span class="scroll-text">Scroll</span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">Engineering Excellence,<br><span class="text-accent">Delivered.</span></h2>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-image animate-on-scroll">
+                        <div class="image-frame">
+                            <div class="image-wrapper">
+                                <div class="image-placeholder">
+                                    <div class="placeholder-icon">
+                                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                            <path d="M2 17l10 5 10-5"/>
+                                            <path d="M2 12l10 5 10-5"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="image-accent"></div>
+                        </div>
+                    </div>
+
+                    <div class="about-text">
+                        <p class="about-lead animate-on-scroll">
+                            We are a premium consulting firm specializing in advanced engineering
+                            solutions, MATLAB development, and enterprise digital transformation.
+                        </p>
+
+                        <p class="about-desc animate-on-scroll">
+                            With over a decade of experience serving Fortune 500 companies and
+                            research institutions, we bring unparalleled expertise in computational
+                            engineering, algorithm development, and systems optimization.
+                        </p>
+
+                        <div class="about-features">
+                            <div class="feature-card animate-on-scroll">
+                                <div class="feature-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                        <polyline points="22 4 12 14.01 9 11.01"/>
+                                    </svg>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Proven Track Record</h4>
+                                    <p>150+ successful enterprise implementations</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-card animate-on-scroll">
+                                <div class="feature-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <line x1="2" y1="12" x2="22" y2="12"/>
+                                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                                    </svg>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Global Reach</h4>
+                                    <p>Clients across 25+ countries worldwide</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-card animate-on-scroll">
+                                <div class="feature-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                                    </svg>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Innovation First</h4>
+                                    <p>Cutting-edge solutions for complex challenges</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">Services</span>
+                    <h2 class="section-title">Comprehensive<br><span class="text-accent">Solutions</span></h2>
+                    <p class="section-desc">
+                        End-to-end enterprise services designed to accelerate your digital
+                        transformation and drive sustainable growth.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card animate-on-scroll" data-tilt>
+                        <div class="service-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                <line x1="8" y1="21" x2="16" y2="21"/>
+                                <line x1="12" y1="17" x2="12" y2="21"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">MATLAB Development</h3>
+                        <p class="service-desc">
+                            Custom MATLAB solutions for data analysis, algorithm development,
+                            simulation, and computational modeling.
+                        </p>
+                        <ul class="service-features">
+                            <li>Algorithm Development</li>
+                            <li>Signal Processing</li>
+                            <li>Machine Learning</li>
+                            <li>Simulation & Modeling</li>
+                        </ul>
+                        <a href="#contact" class="service-link">
+                            <span>Learn More</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="service-card animate-on-scroll" data-tilt>
+                        <div class="service-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Systems Engineering</h3>
+                        <p class="service-desc">
+                            Enterprise-scale system design, optimization, and integration
+                            for complex technical environments.
+                        </p>
+                        <ul class="service-features">
+                            <li>Architecture Design</li>
+                            <li>System Integration</li>
+                            <li>Performance Optimization</li>
+                            <li>Technical Documentation</li>
+                        </ul>
+                        <a href="#contact" class="service-link">
+                            <span>Learn More</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="service-card animate-on-scroll" data-tilt>
+                        <div class="service-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Data Analytics</h3>
+                        <p class="service-desc">
+                            Transform raw data into actionable insights with advanced
+                            analytics and visualization solutions.
+                        </p>
+                        <ul class="service-features">
+                            <li>Business Intelligence</li>
+                            <li>Predictive Analytics</li>
+                            <li>Data Visualization</li>
+                            <li>Statistical Analysis</li>
+                        </ul>
+                        <a href="#contact" class="service-link">
+                            <span>Learn More</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="service-card animate-on-scroll" data-tilt>
+                        <div class="service-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Consulting & Strategy</h3>
+                        <p class="service-desc">
+                            Strategic technology consulting to align your technical
+                            initiatives with business objectives.
+                        </p>
+                        <ul class="service-features">
+                            <li>Digital Transformation</li>
+                            <li>Technology Roadmap</li>
+                            <li>Process Optimization</li>
+                            <li>Change Management</li>
+                        </ul>
+                        <a href="#contact" class="service-link">
+                            <span>Learn More</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="service-card animate-on-scroll" data-tilt>
+                        <div class="service-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <polyline points="16 18 22 12 16 6"/>
+                                <polyline points="8 6 2 12 8 18"/>
+                                <line x1="14" y1="4" x2="10" y2="20"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Custom Development</h3>
+                        <p class="service-desc">
+                            Bespoke software solutions tailored to your unique
+                            business requirements and workflows.
+                        </p>
+                        <ul class="service-features">
+                            <li>Web Applications</li>
+                            <li>API Development</li>
+                            <li>Desktop Software</li>
+                            <li>Automation Tools</li>
+                        </ul>
+                        <a href="#contact" class="service-link">
+                            <span>Learn More</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="service-card animate-on-scroll" data-tilt>
+                        <div class="service-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                                <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                                <path d="M2 8c0-3.31 2.69-6 6-6"/>
+                                <path d="M22 8c0-3.31-2.69-6-6-6"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Training & Support</h3>
+                        <p class="service-desc">
+                            Comprehensive training programs and ongoing support
+                            to maximize your team's technical capabilities.
+                        </p>
+                        <ul class="service-features">
+                            <li>MATLAB Training</li>
+                            <li>Technical Workshops</li>
+                            <li>Documentation</li>
+                            <li>24/7 Support</li>
+                        </ul>
+                        <a href="#contact" class="service-link">
+                            <span>Learn More</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work / Portfolio Section -->
+        <section class="work section" id="work">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">Portfolio</span>
+                    <h2 class="section-title">Selected<br><span class="text-accent">Case Studies</span></h2>
+                    <p class="section-desc">
+                        Explore our portfolio of successful enterprise implementations
+                        and digital transformation projects.
+                    </p>
+                </div>
+
+                <div class="work-filter animate-on-scroll">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="matlab">MATLAB</button>
+                    <button class="filter-btn" data-filter="engineering">Engineering</button>
+                    <button class="filter-btn" data-filter="analytics">Analytics</button>
+                    <button class="filter-btn" data-filter="consulting">Consulting</button>
+                </div>
+
+                <div class="work-grid">
+                    <article class="work-card animate-on-scroll" data-category="matlab engineering">
+                        <div class="work-image">
+                            <div class="work-placeholder">
+                                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                                </svg>
+                            </div>
+                            <div class="work-overlay">
+                                <span class="work-category">MATLAB / Engineering</span>
+                            </div>
+                        </div>
+                        <div class="work-content">
+                            <h3 class="work-title">Autonomous Vehicle Simulation</h3>
+                            <p class="work-desc">
+                                Developed a comprehensive MATLAB-based simulation environment
+                                for testing autonomous driving algorithms for a major automotive OEM.
+                            </p>
+                            <div class="work-meta">
+                                <span class="meta-item">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
+                                    </svg>
+                                    Fortune 500 Client
+                                </span>
+                                <span class="meta-item">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <polyline points="12 6 12 12 16 14"/>
+                                    </svg>
+                                    8 Months
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card animate-on-scroll" data-category="analytics consulting">
+                        <div class="work-image">
+                            <div class="work-placeholder">
+                                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                    <line x1="18" y1="20" x2="18" y2="10"/>
+                                    <line x1="12" y1="20" x2="12" y2="4"/>
+                                    <line x1="6" y1="20" x2="6" y2="14"/>
+                                </svg>
+                            </div>
+                            <div class="work-overlay">
+                                <span class="work-category">Analytics / Consulting</span>
+                            </div>
+                        </div>
+                        <div class="work-content">
+                            <h3 class="work-title">Financial Risk Analytics Platform</h3>
+                            <p class="work-desc">
+                                Built a real-time risk analytics platform processing
+                                millions of transactions daily for a global investment bank.
+                            </p>
+                            <div class="work-meta">
+                                <span class="meta-item">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
+                                    </svg>
+                                    Investment Bank
+                                </span>
+                                <span class="meta-item">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <polyline points="12 6 12 12 16 14"/>
+                                    </svg>
+                                    12 Months
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card animate-on-scroll" data-category="matlab">
+                        <div class="work-image">
+                            <div class="work-placeholder">
+                                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                                </svg>
+                            </div>
+                            <div class="work-overlay">
+                                <span class="work-category">MATLAB</span>
+                            </div>
+                        </div>
+                        <div class="work-content">
+                            <h3 class="work-title">Medical Imaging Analysis Suite</h3>
+                            <p class="work-desc">
+                                Created advanced image processing algorithms for
+                                medical diagnostics, achieving 99.2% accuracy in tumor detection.
+                            </p>
+                            <div class="work-meta">
+                                <span class="meta-item">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
+                                    </svg>
+                                    Healthcare
+                                </span>
+                                <span class="meta-item">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <polyline points="12 6 12 12 16 14"/>
+                                    </svg>
+                                    6 Months
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card animate-on-scroll" data-category="engineering consulting">
+                        <div class="work-image">
+                            <div class="work-placeholder">
+                                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                    <circle cx="12" cy="12" r="3"/>
+                                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                                </svg>
+                            </div>
+                            <div class="work-overlay">
+                                <span class="work-category">Engineering / Consulting</span>
+                            </div>
+                        </div>
+                        <div class="work-content">
+                            <h3 class="work-title">Smart Manufacturing System</h3>
+                            <p class="work-desc">
+                                Implemented IoT-enabled predictive maintenance system
+                                reducing downtime by 45% for a manufacturing conglomerate.
+                            </p>
+                            <div class="work-meta">
+                                <span class="meta-item">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
+                                    </svg>
+                                    Manufacturing
+                                </span>
+                                <span class="meta-item">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <polyline points="12 6 12 12 16 14"/>
+                                    </svg>
+                                    10 Months
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card animate-on-scroll" data-category="analytics">
+                        <div class="work-image">
+                            <div class="work-placeholder">
+                                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                    <path d="M21.21 15.89A10 10 0 1 1 8 2.83"/>
+                                    <path d="M22 12A10 10 0 0 0 12 2v10z"/>
+                                </svg>
+                            </div>
+                            <div class="work-overlay">
+                                <span class="work-category">Analytics</span>
+                            </div>
+                        </div>
+                        <div class="work-content">
+                            <h3 class="work-title">Supply Chain Optimization</h3>
+                            <p class="work-desc">
+                                Developed ML-powered demand forecasting system
+                                improving inventory efficiency by 32% for retail giant.
+                            </p>
+                            <div class="work-meta">
+                                <span class="meta-item">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
+                                    </svg>
+                                    Retail
+                                </span>
+                                <span class="meta-item">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <polyline points="12 6 12 12 16 14"/>
+                                    </svg>
+                                    5 Months
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card animate-on-scroll" data-category="matlab engineering">
+                        <div class="work-image">
+                            <div class="work-placeholder">
+                                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                    <path d="M2 17l10 5 10-5"/>
+                                    <path d="M2 12l10 5 10-5"/>
+                                </svg>
+                            </div>
+                            <div class="work-overlay">
+                                <span class="work-category">MATLAB / Engineering</span>
+                            </div>
+                        </div>
+                        <div class="work-content">
+                            <h3 class="work-title">Aerospace Control Systems</h3>
+                            <p class="work-desc">
+                                Designed and validated flight control algorithms
+                                meeting DO-178C standards for commercial aircraft.
+                            </p>
+                            <div class="work-meta">
+                                <span class="meta-item">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
+                                    </svg>
+                                    Aerospace
+                                </span>
+                                <span class="meta-item">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <polyline points="12 6 12 12 16 14"/>
+                                    </svg>
+                                    18 Months
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="work-cta animate-on-scroll">
+                    <a href="#contact" class="btn btn-primary btn-large">
+                        <span>Discuss Your Project</span>
+                        <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section" id="testimonials">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">Testimonials</span>
+                    <h2 class="section-title">Client<br><span class="text-accent">Success Stories</span></h2>
+                    <p class="section-desc">
+                        Hear from enterprise leaders who have transformed their
+                        operations through our partnership.
+                    </p>
+                </div>
+
+                <div class="testimonials-slider" id="testimonials-slider">
+                    <div class="slider-track">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="testimonial-rating">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                </div>
+                                <blockquote class="testimonial-quote">
+                                    "The MATLAB simulation environment they developed has revolutionized
+                                    our testing process. We've reduced development cycles by 40% while
+                                    improving accuracy. Exceptional technical expertise and professionalism."
+                                </blockquote>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <span>JM</span>
+                                </div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Dr. James Mitchell</h4>
+                                    <p class="author-title">VP Engineering, AutoTech Corp</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="testimonial-rating">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                </div>
+                                <blockquote class="testimonial-quote">
+                                    "Their risk analytics platform handles our transaction volume
+                                    flawlessly. The team's deep understanding of financial systems
+                                    and regulatory requirements made them the perfect partner."
+                                </blockquote>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <span>SC</span>
+                                </div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Sarah Chen</h4>
+                                    <p class="author-title">CTO, Global Investment Bank</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="testimonial-rating">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                </div>
+                                <blockquote class="testimonial-quote">
+                                    "The predictive maintenance system has transformed our operations.
+                                    45% reduction in downtime translates to millions in savings.
+                                    A truly world-class engineering team."
+                                </blockquote>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <span>RK</span>
+                                </div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Robert Kim</h4>
+                                    <p class="author-title">COO, Industrial Manufacturing Inc</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="testimonial-rating">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                </div>
+                                <blockquote class="testimonial-quote">
+                                    "Outstanding medical imaging algorithms with remarkable accuracy.
+                                    Their solution has significantly improved our diagnostic capabilities
+                                    and patient outcomes. Highly recommended."
+                                </blockquote>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <span>EP</span>
+                                </div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Dr. Elena Patel</h4>
+                                    <p class="author-title">Chief Medical Officer, MedTech Solutions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slider-controls">
+                        <button class="slider-btn slider-prev" aria-label="Previous testimonial">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M19 12H5M12 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        <div class="slider-dots" id="slider-dots"></div>
+                        <button class="slider-btn slider-next" aria-label="Next testimonial">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta section">
+            <div class="container">
+                <div class="cta-content animate-on-scroll">
+                    <div class="cta-badge">
+                        <span class="badge-dot"></span>
+                        <span>Limited Availability</span>
+                    </div>
+                    <h2 class="cta-title">Ready to Transform Your<br><span class="text-accent">Enterprise?</span></h2>
+                    <p class="cta-desc">
+                        Join 50+ industry leaders who have accelerated their digital
+                        transformation with our expertise. Let's discuss your vision.
+                    </p>
+                    <div class="cta-actions">
+                        <a href="#contact" class="btn btn-primary btn-large">
+                            <span>Schedule Consultation</span>
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                        <a href="#pricing" class="btn btn-outline btn-large">
+                            <span>View Pricing</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section with Payment Integration -->
+        <section class="pricing section" id="pricing">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <span class="section-tag">Pricing</span>
+                    <h2 class="section-title">Investment<br><span class="text-accent">Packages</span></h2>
+                    <p class="section-desc">
+                        Flexible engagement models designed for enterprise requirements.
+                        Custom solutions available upon request.
+                    </p>
+                </div>
+
+                <div class="pricing-grid">
+                    <div class="pricing-card animate-on-scroll">
+                        <div class="pricing-header">
+                            <h3 class="pricing-name">Consulting</h3>
+                            <p class="pricing-desc">Strategic guidance and technical advisory</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">5,000</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>20 hours of consulting</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Technical architecture review</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Strategy documentation</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Email & chat support</span>
+                            </li>
+                        </ul>
+                        <button class="btn btn-outline btn-full pricing-btn" data-plan="consulting" data-amount="5000">
+                            Get Started
+                        </button>
+                    </div>
+
+                    <div class="pricing-card pricing-featured animate-on-scroll">
+                        <div class="pricing-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3 class="pricing-name">Enterprise</h3>
+                            <p class="pricing-desc">Full-service implementation partner</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">15,000</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Dedicated project team</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Custom development</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>MATLAB/Engineering solutions</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Priority 24/7 support</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Quarterly business reviews</span>
+                            </li>
+                        </ul>
+                        <button class="btn btn-primary btn-full pricing-btn" data-plan="enterprise" data-amount="15000">
+                            Get Started
+                        </button>
+                    </div>
+
+                    <div class="pricing-card animate-on-scroll">
+                        <div class="pricing-header">
+                            <h3 class="pricing-name">Custom</h3>
+                            <p class="pricing-desc">Tailored enterprise solutions</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="price-amount">Custom</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Fully customized scope</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>On-site engagement option</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Dedicated account manager</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>SLA guarantees</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Enterprise security compliance</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline btn-full">
+                            Contact Sales
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info animate-on-scroll">
+                        <span class="section-tag">Contact</span>
+                        <h2 class="section-title">Let's Build<br><span class="text-accent">Together</span></h2>
+                        <p class="contact-desc">
+                            Ready to discuss your project? Reach out and let's explore
+                            how we can help transform your vision into reality.
+                        </p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                        <polyline points="22,6 12,13 2,6"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:hello@arince.io">hello@arince.io</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Phone</span>
+                                    <a href="tel:+14155551234">+1 (415) 555-1234</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                        <circle cx="12" cy="10" r="3"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Location</span>
+                                    <span>San Francisco, CA</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-social">
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                    <rect x="2" y="9" width="4" height="12"/>
+                                    <circle cx="4" cy="4" r="2"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="GitHub">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper animate-on-scroll">
+                        <form class="contact-form" id="contact-form" data-netlify="true" name="contact">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" id="name" name="name" class="form-input" required placeholder="John Doe">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" id="email" name="email" class="form-input" required placeholder="john@company.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="company" class="form-label">Company</label>
+                                <input type="text" id="company" name="company" class="form-input" placeholder="Company Inc.">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service" class="form-label">Service Interest</label>
+                                <select id="service" name="service" class="form-select">
+                                    <option value="">Select a service</option>
+                                    <option value="matlab">MATLAB Development</option>
+                                    <option value="engineering">Systems Engineering</option>
+                                    <option value="analytics">Data Analytics</option>
+                                    <option value="consulting">Consulting & Strategy</option>
+                                    <option value="development">Custom Development</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group form-full">
+                                <label for="message" class="form-label">Project Details</label>
+                                <textarea id="message" name="message" class="form-textarea" rows="4" required placeholder="Tell us about your project..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full form-submit">
+                                <span>Send Message</span>
+                                <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"/>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">Arince</a>
+                    <p class="footer-tagline">
+                        Enterprise consulting and digital solutions
+                        that drive measurable results.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">MATLAB Development</a></li>
+                            <li><a href="#services">Systems Engineering</a></li>
+                            <li><a href="#services">Data Analytics</a></li>
+                            <li><a href="#services">Consulting</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#work">Portfolio</a></li>
+                            <li><a href="#testimonials">Testimonials</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2024 Arince. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                            <rect x="2" y="9" width="4" height="12"/>
+                            <circle cx="4" cy="4" r="2"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="GitHub">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Payment Modal -->
+    <div class="modal" id="payment-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+
+            <div class="modal-header">
+                <h3 class="modal-title">Complete Your Purchase</h3>
+                <p class="modal-subtitle">Select your preferred payment method</p>
+            </div>
+
+            <div class="modal-body">
+                <div class="payment-summary">
+                    <span class="summary-label">Selected Plan:</span>
+                    <span class="summary-plan" id="modal-plan">Enterprise</span>
+                    <span class="summary-amount" id="modal-amount">$15,000/month</span>
+                </div>
+
+                <div class="payment-methods">
+                    <div class="payment-region">
+                        <h4>International Payments</h4>
+                        <button class="payment-method-btn stripe-btn" id="stripe-pay">
+                            <svg width="60" height="25" viewBox="0 0 60 25" fill="currentColor">
+                                <path d="M59.64 14.28h-8.06c.19 1.93 1.6 2.55 3.2 2.55 1.64 0 2.96-.27 4.06-.68v3.52c-1.3.56-2.96.95-4.94.95-4.3 0-7.12-2.52-7.12-7.24 0-4.08 2.53-7.26 6.68-7.26 4.12 0 6.18 3.18 6.18 7.16v1zm-8.06-2.87h4.14c0-1.4-.69-2.46-2.07-2.46s-2.07 1.07-2.07 2.46zM43.68 0v19.36h4.78V0h-4.78zm-5.97 6.12c1.48 0 2.57.4 3.38.89l-.89-4.11c-.8-.31-2.07-.55-3.38-.55-3.2 0-5.47 1.6-5.47 4.47 0 3.99 5.74 3.39 5.74 5.19 0 .71-.66 1.07-1.8 1.07-1.64 0-3.38-.67-4.54-1.36v4.47c1.16.53 2.97.97 4.94.97 3.36 0 5.67-1.56 5.67-4.47 0-4.31-5.82-3.59-5.82-5.31 0-.6.54-.95 1.65-.95l.52-.31zM26.04 6.12c1.64 0 2.85.55 3.73 1.11l1.11-4.27c-.8-.4-2.41-.96-4.7-.96-5.02 0-8.46 3.27-8.46 7.24 0 4.55 3.84 7.24 8.18 7.24 2.25 0 3.9-.44 4.86-.95v-4.47c-.93.56-2.25 1.07-3.98 1.07-2.69 0-4.58-1.31-4.58-3.65 0-2.14 1.68-3.36 3.84-3.36zm-13.9-3.6l-4.7 1.11-.04 14.15c0 2.62 1.96 4.47 4.58 4.47 1.44 0 2.53-.27 3.11-.58v-3.6c-.58.23-3.46 1.04-3.46-1.56V10.2h3.46V6.12h-3.46l.51-3.6zM0 10.32c0-1.4.8-1.95 2.1-1.95 1.36 0 3.07.4 4.43 1.15V5.19c-1.48-.58-2.96-.87-4.43-.87C.74 4.32 0 6.31 0 8.91v.08c0 4.55 6.17 3.79 6.17 5.75 0 1.68-1.48 2.22-3.55 2.22-1.54 0-3.42-.64-4.94-1.48v4.43c1.68.72 3.38 1.03 4.94 1.03 3.38 0 5.67-1.64 5.67-4.62 0-4.91-6.29-4.03-6.29-5.89v-.11z"/>
+                            </svg>
+                            <span>Pay with Stripe</span>
+                        </button>
+                    </div>
+
+                    <div class="payment-region">
+                        <h4>India (INR)</h4>
+                        <button class="payment-method-btn razorpay-btn" id="razorpay-pay">
+                            <svg width="100" height="20" viewBox="0 0 100 20" fill="currentColor">
+                                <path d="M7.26 16.76L10.92 3.06H14.72L10.02 20H5.86L1.18 3.06H4.98L8.64 16.76H7.26ZM16.5 20V3.06H19.78V20H16.5ZM29.4 20L27.06 14.36H23.88L23.04 20H19.76L23.02 3.06H29.38L32.68 20H29.4ZM26.44 11.54L25.32 6.74L24.42 11.54H26.44ZM42.06 20H36.02L35.18 17.06H38.74L42.06 20ZM44.74 20L41.04 3.06H44.32L46.68 14.36L49.04 3.06H52.32L48.62 20H44.74Z"/>
+                            </svg>
+                            <span>Pay with Razorpay</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="payment-security">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                    <span>Secure 256-bit SSL encrypted payment</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/payments.js"></script>
+</body>
+</html>
